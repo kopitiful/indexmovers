@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-28T03:38:48.870255+00:00",
+  "last_update": "2026-11-28T18:00:40.825367+00:00",
   "indices": {
     "dax": {
       "label": "DAX",
@@ -7,66 +7,66 @@
       "constituents_count": 40,
       "winners": [
         {
-          "ticker": "HEI.DE",
-          "name": "Heidelberg Materials",
-          "change_pct": 6.32,
-          "price": 185.9
+          "ticker": "RHM.DE",
+          "name": "Rheinmetall",
+          "change_pct": 14.09,
+          "price": 791.1
         },
         {
           "ticker": "BMW.DE",
           "name": "BMW",
-          "change_pct": 6.22,
-          "price": 57.72
-        },
-        {
-          "ticker": "BEI.DE",
-          "name": "Beiersdorf",
-          "change_pct": 5.72,
-          "price": 83.54
+          "change_pct": 9.73,
+          "price": 58.66
         },
         {
           "ticker": "VOW3.DE",
           "name": "Volkswagen Group",
-          "change_pct": 5.57,
-          "price": 68.24
+          "change_pct": 9.55,
+          "price": 68.6
         },
         {
-          "ticker": "RHM.DE",
-          "name": "Rheinmetall",
-          "change_pct": 5.53,
-          "price": 765.7
+          "ticker": "PAH3.DE",
+          "name": "Porsche SE",
+          "change_pct": 8.98,
+          "price": 24.28
+        },
+        {
+          "ticker": "HEI.DE",
+          "name": "Heidelberg Materials",
+          "change_pct": 7.78,
+          "price": 187.05
         }
       ],
       "losers": [
         {
-          "ticker": "IFX.DE",
-          "name": "Infineon Technologies",
-          "change_pct": -14.17,
-          "price": 42.35
-        },
-        {
           "ticker": "CBK.DE",
           "name": "Commerzbank",
-          "change_pct": -10.65,
-          "price": 33.3
+          "change_pct": -10.12,
+          "price": 32.67
         },
         {
-          "ticker": "ENR.DE",
-          "name": "Siemens Energy",
-          "change_pct": -7.66,
-          "price": 117.0
+          "ticker": "IFX.DE",
+          "name": "Infineon Technologies",
+          "change_pct": -4.29,
+          "price": 43.49
+        },
+        {
+          "ticker": "BAYN.DE",
+          "name": "Bayer",
+          "change_pct": -0.94,
+          "price": 52.86
         },
         {
           "ticker": "SIE.DE",
           "name": "Siemens",
-          "change_pct": -6.22,
-          "price": 250.3
+          "change_pct": -0.81,
+          "price": 252.6
         },
         {
-          "ticker": "G24.DE",
-          "name": "Scout24",
-          "change_pct": -5.35,
-          "price": 83.1
+          "ticker": "QIA.DE",
+          "name": "Qiagen",
+          "change_pct": 0.13,
+          "price": 45.13
         }
       ]
     },
@@ -78,64 +78,64 @@
         {
           "ticker": "SAN.PA",
           "name": "Sanofi",
-          "change_pct": 17.95,
-          "price": 98.83
-        },
-        {
-          "ticker": "ADYEN.AS",
-          "name": "Adyen",
-          "change_pct": 7.69,
-          "price": 868.4
-        },
-        {
-          "ticker": "BMW.DE",
-          "name": "BMW",
-          "change_pct": 6.22,
-          "price": 57.72
+          "change_pct": 14.99,
+          "price": 97.65
         },
         {
           "ticker": "RHM.DE",
           "name": "Rheinmetall",
-          "change_pct": 5.53,
-          "price": 765.7
+          "change_pct": 14.09,
+          "price": 791.1
         },
         {
-          "ticker": "AD.AS",
-          "name": "Ahold Delhaize",
-          "change_pct": 4.84,
-          "price": 35.96
+          "ticker": "ADYEN.AS",
+          "name": "Adyen",
+          "change_pct": 11.23,
+          "price": 882.6
+        },
+        {
+          "ticker": "BMW.DE",
+          "name": "BMW",
+          "change_pct": 9.73,
+          "price": 58.66
+        },
+        {
+          "ticker": "NOKIA.HE",
+          "name": "Nokia",
+          "change_pct": 7.51,
+          "price": 6.93
         }
       ],
       "losers": [
         {
           "ticker": "IFX.DE",
           "name": "Infineon Technologies",
-          "change_pct": -14.17,
-          "price": 42.35
-        },
-        {
-          "ticker": "ASML.AS",
-          "name": "ASML Holding",
-          "change_pct": -9.32,
-          "price": 1168.2
-        },
-        {
-          "ticker": "ENR.DE",
-          "name": "Siemens Energy",
-          "change_pct": -7.66,
-          "price": 117.0
+          "change_pct": -4.29,
+          "price": 43.49
         },
         {
           "ticker": "SU.PA",
           "name": "Schneider Electric",
-          "change_pct": -6.89,
-          "price": 219.05
+          "change_pct": -2.8,
+          "price": 220.2
         },
         {
-          "ticker": "PRX.AS",
-          "name": "Prosus",
-          "change_pct": -6.42,
-          "price": 30.03
+          "ticker": "ABI.BR",
+          "name": "Anheuser-Busch InBev",
+          "change_pct": -1.29,
+          "price": 72.06
+        },
+        {
+          "ticker": "BAYN.DE",
+          "name": "Bayer",
+          "change_pct": -0.94,
+          "price": 52.86
+        },
+        {
+          "ticker": "EL.PA",
+          "name": "EssilorLuxottica",
+          "change_pct": -0.86,
+          "price": 173.1
         }
       ]
     },
