@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-21T17:11:51.837913+00:00",
+  "last_update": "2026-11-28T03:38:48.870255+00:00",
   "indices": {
     "dax": {
       "label": "DAX",
@@ -7,66 +7,66 @@
       "constituents_count": 40,
       "winners": [
         {
-          "ticker": "VNA.DE",
-          "name": "Vonovia",
-          "change_pct": 0.81,
-          "price": 16.89
+          "ticker": "HEI.DE",
+          "name": "Heidelberg Materials",
+          "change_pct": 6.32,
+          "price": 185.9
         },
         {
-          "ticker": "QIA.DE",
-          "name": "Qiagen",
-          "change_pct": -0.51,
-          "price": 45.07
+          "ticker": "BMW.DE",
+          "name": "BMW",
+          "change_pct": 6.22,
+          "price": 57.72
         },
         {
-          "ticker": "ZAL.DE",
-          "name": "Zalando",
-          "change_pct": -0.81,
-          "price": 28.24
+          "ticker": "BEI.DE",
+          "name": "Beiersdorf",
+          "change_pct": 5.72,
+          "price": 83.54
         },
         {
-          "ticker": "DTE.DE",
-          "name": "Deutsche Telekom",
-          "change_pct": -0.98,
-          "price": 26.34
-        },
-        {
-          "ticker": "HEN3.DE",
-          "name": "Henkel",
-          "change_pct": -1.4,
-          "price": 85.72
-        }
-      ],
-      "losers": [
-        {
-          "ticker": "SAP.DE",
-          "name": "SAP",
-          "change_pct": -13.95,
-          "price": 183.68
-        },
-        {
-          "ticker": "DBK.DE",
-          "name": "Deutsche Bank",
-          "change_pct": -12.22,
-          "price": 29.13
-        },
-        {
-          "ticker": "G24.DE",
-          "name": "Scout24",
-          "change_pct": -11.26,
-          "price": 80.75
-        },
-        {
-          "ticker": "ENR.DE",
-          "name": "Siemens Energy",
-          "change_pct": -9.87,
-          "price": 118.32
+          "ticker": "VOW3.DE",
+          "name": "Volkswagen Group",
+          "change_pct": 5.57,
+          "price": 68.24
         },
         {
           "ticker": "RHM.DE",
           "name": "Rheinmetall",
-          "change_pct": -9.42,
-          "price": 693.4
+          "change_pct": 5.53,
+          "price": 765.7
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "IFX.DE",
+          "name": "Infineon Technologies",
+          "change_pct": -14.17,
+          "price": 42.35
+        },
+        {
+          "ticker": "CBK.DE",
+          "name": "Commerzbank",
+          "change_pct": -10.65,
+          "price": 33.3
+        },
+        {
+          "ticker": "ENR.DE",
+          "name": "Siemens Energy",
+          "change_pct": -7.66,
+          "price": 117.0
+        },
+        {
+          "ticker": "SIE.DE",
+          "name": "Siemens",
+          "change_pct": -6.22,
+          "price": 250.3
+        },
+        {
+          "ticker": "G24.DE",
+          "name": "Scout24",
+          "change_pct": -5.35,
+          "price": 83.1
         }
       ]
     },
@@ -76,66 +76,66 @@
       "constituents_count": 50,
       "winners": [
         {
-          "ticker": "DTE.DE",
-          "name": "Deutsche Telekom",
-          "change_pct": -0.98,
-          "price": 26.34
+          "ticker": "SAN.PA",
+          "name": "Sanofi",
+          "change_pct": 17.95,
+          "price": 98.83
         },
         {
-          "ticker": "MUV2.DE",
-          "name": "Munich Re",
-          "change_pct": -1.89,
-          "price": 580.0
+          "ticker": "ADYEN.AS",
+          "name": "Adyen",
+          "change_pct": 7.69,
+          "price": 868.4
         },
         {
-          "ticker": "BN.PA",
-          "name": "Danone",
-          "change_pct": -2.18,
-          "price": 68.28
+          "ticker": "BMW.DE",
+          "name": "BMW",
+          "change_pct": 6.22,
+          "price": 57.72
         },
         {
-          "ticker": "RACE.MI",
-          "name": "Ferrari",
-          "change_pct": -2.34,
-          "price": 363.1
+          "ticker": "RHM.DE",
+          "name": "Rheinmetall",
+          "change_pct": 5.53,
+          "price": 765.7
         },
         {
-          "ticker": "ARGX.BR",
-          "name": "Argenx",
-          "change_pct": -2.91,
-          "price": 852.8
+          "ticker": "AD.AS",
+          "name": "Ahold Delhaize",
+          "change_pct": 4.84,
+          "price": 35.96
         }
       ],
       "losers": [
         {
-          "ticker": "PRX.AS",
-          "name": "Prosus",
-          "change_pct": -15.41,
-          "price": 30.19
-        },
-        {
-          "ticker": "SAP.DE",
-          "name": "SAP",
-          "change_pct": -13.95,
-          "price": 183.68
+          "ticker": "IFX.DE",
+          "name": "Infineon Technologies",
+          "change_pct": -14.17,
+          "price": 42.35
         },
         {
           "ticker": "ASML.AS",
           "name": "ASML Holding",
-          "change_pct": -12.76,
-          "price": 1168.0
+          "change_pct": -9.32,
+          "price": 1168.2
         },
         {
-          "ticker": "DBK.DE",
-          "name": "Deutsche Bank",
-          "change_pct": -12.22,
-          "price": 29.13
+          "ticker": "ENR.DE",
+          "name": "Siemens Energy",
+          "change_pct": -7.66,
+          "price": 117.0
         },
         {
-          "ticker": "NOKIA.HE",
-          "name": "Nokia",
-          "change_pct": -11.65,
-          "price": 6.44
+          "ticker": "SU.PA",
+          "name": "Schneider Electric",
+          "change_pct": -6.89,
+          "price": 219.05
+        },
+        {
+          "ticker": "PRX.AS",
+          "name": "Prosus",
+          "change_pct": -6.42,
+          "price": 30.03
         }
       ]
     },
@@ -145,66 +145,66 @@
       "constituents_count": 503,
       "winners": [
         {
-          "ticker": "TSN",
-          "name": "Tyson Foods",
-          "change_pct": 10.71,
-          "price": 65.12
+          "ticker": "CSGP",
+          "name": "CoStar Group",
+          "change_pct": 21.67,
+          "price": 34.92
         },
         {
-          "ticker": "HRL",
-          "name": "Hormel Foods",
-          "change_pct": 6.56,
-          "price": 23.54
+          "ticker": "AXON",
+          "name": "Axon Enterprise",
+          "change_pct": 18.41,
+          "price": 363.48
         },
         {
-          "ticker": "PANW",
-          "name": "Palo Alto Networks",
-          "change_pct": 6.54,
-          "price": 343.32
+          "ticker": "GPN",
+          "name": "Global Payments",
+          "change_pct": 16.19,
+          "price": 97.04
         },
         {
-          "ticker": "TSCO",
-          "name": "Tractor Supply",
-          "change_pct": 5.46,
-          "price": 38.44
+          "ticker": "HPQ",
+          "name": "HP Inc.",
+          "change_pct": 15.56,
+          "price": 32.15
         },
         {
-          "ticker": "OKTA",
-          "name": "Okta, Inc.",
-          "change_pct": 4.7,
-          "price": 191.46
+          "ticker": "CHTR",
+          "name": "Charter Communications",
+          "change_pct": 15.54,
+          "price": 153.87
         }
       ],
       "losers": [
         {
-          "ticker": "BE",
-          "name": "Bloom Energy",
-          "change_pct": -25.83,
-          "price": 142.39
+          "ticker": "SNDK",
+          "name": "Sandisk",
+          "change_pct": -19.45,
+          "price": 94.39
         },
         {
-          "ticker": "MU",
-          "name": "Micron Technology",
-          "change_pct": -23.62,
-          "price": 594.51
+          "ticker": "AMD",
+          "name": "Advanced Micro Devices",
+          "change_pct": -13.22,
+          "price": 424.54
         },
         {
-          "ticker": "NVDA",
-          "name": "Nvidia",
-          "change_pct": -22.92,
-          "price": 125.53
+          "ticker": "INTU",
+          "name": "Intuit",
+          "change_pct": -12.28,
+          "price": 271.94
         },
         {
-          "ticker": "LITE",
-          "name": "Lumentum",
-          "change_pct": -22.81,
-          "price": 460.54
+          "ticker": "CRWD",
+          "name": "CrowdStrike",
+          "change_pct": -10.79,
+          "price": 217.2
         },
         {
-          "ticker": "FCX",
-          "name": "Freeport-McMoRan",
-          "change_pct": -22.37,
-          "price": 45.99
+          "ticker": "AVGO",
+          "name": "Broadcom",
+          "change_pct": -9.9,
+          "price": 312.34
         }
       ]
     }
