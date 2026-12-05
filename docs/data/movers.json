@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-05T03:13:04.194041+00:00",
+  "last_update": "2026-12-05T18:41:03.111176+00:00",
   "indices": {
     "dax": {
       "label": "DAX",
@@ -9,64 +9,64 @@
         {
           "ticker": "ENR.DE",
           "name": "Siemens Energy",
-          "change_pct": 14.0,
-          "price": 133.38
+          "change_pct": 9.11,
+          "price": 130.04
         },
         {
           "ticker": "IFX.DE",
           "name": "Infineon Technologies",
-          "change_pct": 13.0,
-          "price": 47.86
+          "change_pct": 8.14,
+          "price": 47.03
         },
         {
           "ticker": "DTG.DE",
           "name": "Daimler Truck",
-          "change_pct": 8.54,
-          "price": 45.75
-        },
-        {
-          "ticker": "SIE.DE",
-          "name": "Siemens",
-          "change_pct": 7.57,
-          "price": 269.25
+          "change_pct": 6.95,
+          "price": 45.99
         },
         {
           "ticker": "RWE.DE",
           "name": "RWE",
-          "change_pct": 7.26,
-          "price": 60.88
+          "change_pct": 6.46,
+          "price": 60.96
+        },
+        {
+          "ticker": "SIE.DE",
+          "name": "Siemens",
+          "change_pct": 6.02,
+          "price": 267.8
         }
       ],
       "losers": [
         {
           "ticker": "VOW3.DE",
           "name": "Volkswagen Group",
-          "change_pct": -5.33,
-          "price": 64.6
+          "change_pct": -6.71,
+          "price": 64.0
         },
         {
-          "ticker": "SAP.DE",
-          "name": "SAP",
-          "change_pct": -4.18,
-          "price": 186.02
+          "ticker": "ZAL.DE",
+          "name": "Zalando",
+          "change_pct": -5.03,
+          "price": 28.33
         },
         {
           "ticker": "PAH3.DE",
           "name": "Porsche SE",
-          "change_pct": -3.87,
-          "price": 23.12
+          "change_pct": -4.49,
+          "price": 23.19
         },
         {
           "ticker": "MBG.DE",
           "name": "Mercedes-Benz Group",
-          "change_pct": -3.76,
-          "price": 37.24
+          "change_pct": -3.77,
+          "price": 37.48
         },
         {
           "ticker": "CBK.DE",
           "name": "Commerzbank",
-          "change_pct": -3.69,
-          "price": 32.07
+          "change_pct": -3.76,
+          "price": 31.44
         }
       ]
     },
@@ -78,64 +78,64 @@
         {
           "ticker": "ARGX.BR",
           "name": "Argenx",
-          "change_pct": 23.09,
-          "price": 1094.5
-        },
-        {
-          "ticker": "NOKIA.HE",
-          "name": "Nokia",
-          "change_pct": 16.17,
-          "price": 7.71
+          "change_pct": 22.74,
+          "price": 1112.5
         },
         {
           "ticker": "ENR.DE",
           "name": "Siemens Energy",
-          "change_pct": 14.0,
-          "price": 133.38
+          "change_pct": 9.11,
+          "price": 130.04
         },
         {
           "ticker": "IFX.DE",
           "name": "Infineon Technologies",
-          "change_pct": 13.0,
-          "price": 47.86
+          "change_pct": 8.14,
+          "price": 47.03
         },
         {
-          "ticker": "SU.PA",
-          "name": "Schneider Electric",
-          "change_pct": 8.61,
-          "price": 237.9
+          "ticker": "NOKIA.HE",
+          "name": "Nokia",
+          "change_pct": 6.12,
+          "price": 7.35
+        },
+        {
+          "ticker": "SIE.DE",
+          "name": "Siemens",
+          "change_pct": 6.02,
+          "price": 267.8
         }
       ],
       "losers": [
         {
-          "ticker": "SAP.DE",
-          "name": "SAP",
-          "change_pct": -4.18,
-          "price": 186.02
+          "ticker": "ADYEN.AS",
+          "name": "Adyen",
+          "change_pct": -4.4,
+          "price": 843.8
         },
         {
           "ticker": "MBG.DE",
           "name": "Mercedes-Benz Group",
-          "change_pct": -3.76,
-          "price": 37.24
+          "change_pct": -3.77,
+          "price": 37.48
         },
         {
-          "ticker": "ADYEN.AS",
-          "name": "Adyen",
-          "change_pct": -3.34,
-          "price": 839.4
+          "ticker": "PRX.AS",
+          "name": "Prosus",
+          "change_pct": -2.44,
+          "price": 30.56
         },
         {
           "ticker": "MUV2.DE",
           "name": "Munich Re",
-          "change_pct": -3.26,
-          "price": 570.0
+          "change_pct": -2.39,
+          "price": 571.4
         },
         {
-          "ticker": "AD.AS",
-          "name": "Ahold Delhaize",
-          "change_pct": -2.39,
-          "price": 35.1
+          "ticker": "SAN.MC",
+          "name": "Banco Santander",
+          "change_pct": -2.37,
+          "price": 10.64
         }
       ]
     },
